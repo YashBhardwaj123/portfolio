@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yash Bhardwaj - Backend Architect</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="loader" id="loader">
+        <div class="loader-content">
+            <div class="loader-text">INITIALIZING...</div>
+            <div class="loader-bar">
+                <div class="loader-progress"></div>
+            </div>
+        </div>
+    </div>
+
+    <div class="cursor"></div>
+    <div class="cursor-follower"></div>
+
+    <div class="scroll-progress"></div>
+
+    <div class="particles" id="particles"></div>
+
+    <canvas class="matrix-rain" id="matrix"></canvas>
+
+    <nav id="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">YB</a>
+            <ul class="nav-links">
+                <li><a href="#home" data-text="HOME">HOME</a></li>
+                <li><a href="#about" data-text="ABOUT">ABOUT</a></li>
+                <li><a href="#skills" data-text="SKILLS">SKILLS</a></li>
+                <li><a href="#projects" data-text="PROJECTS">PROJECTS</a></li>
+                <li><a href="#contact" data-text="CONTACT">CONTACT</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <section id="home" class="hero">
+        <div class="hero-bg"></div>
+        <div class="hero-content">
+            <div class="glitch-wrapper">
+                <h1 class="glitch" data-text="YASH BHARDWAJ">YASH BHARDWAJ</h1>
+            </div>
+            <p class="hero-subtitle">Software developer</p>
+            <p class="hero-description">Crafting scalable backend solutions with Node.js, optimizing performance, and building robust APIs that power modern applications</p>
+            <div class="hero-buttons">
+                <button class="cyber-btn" onclick="document.getElementById('projects').scrollIntoView({behavior: 'smooth'})">
+                    VIEW WORK
+                </button>
+                <button class="cyber-btn secondary" onclick="document.getElementById('contact').scrollIntoView({behavior: 'smooth'})">
+                    CONNECT
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="about">
+        <h2 class="section-title">ABOUT ME</h2>
+        <div class="about-content">
+            <div class="about-visual">
+                <div class="about-card">
+                    <div class="about-card-inner">
+                        <div style="text-align: center;">
+                            <i class="fas fa-code" style="font-size: 4rem; color: var(--primary);"></i>
+                            <h3 style="margin-top: 20px; color: var(--light);">IIIT Bhopal</h3>
+                            <p style="color: var(--gray);">ECE Engineering</p>
+                            <p style="color: var(--primary); font-size: 1.5rem; font-weight: bold;">CGPA: 7.9</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="about-text">
+                <h3>Backend Specialist</h3>
+                <p>I'm a passionate backend developer with expertise in building high-performance, scalable systems. My focus is on creating efficient APIs, optimizing database queries, and implementing caching strategies that reduce latency by up to 40%.</p>
+                <p>With a strong foundation in computer science principles and hands-on experience with modern technologies, I transform complex requirements into elegant, maintainable code solutions.</p>
+                <div class="stats-grid">
+                    <div class="stat-card">
+                        <span class="stat-number">5000+</span>
+                        <span class="stat-label">Videos Served</span>
+                    </div>
+                    <div class="stat-card">
+                        <span class="stat-number">40%</span>
+                        <span class="stat-label">Latency Reduced</span>
+                    </div>
+                    <div class="stat-card">
+                        <span class="stat-number">99%</span>
+                        <span class="stat-label">Uptime</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills" class="skills">
+        <div class="skills-container">
+            <h2 class="section-title">TECHNICAL ARSENAL</h2>
+            <div class="skills-grid">
+                <div class="skill-card">
+                    <div class="skill-icon"><i class="fas fa-server"></i></div>
+                    <h3 class="skill-title">Backend Tech</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Node.js</span>
+                        <span class="skill-tag">Express.js</span>
+                        <span class="skill-tag">REST APIs</span>
+                        <span class="skill-tag">MongoDB</span>
+                        <span class="skill-tag">Firebase</span>
+                    </div>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-icon"><i class="fas fa-database"></i></div>
+                    <h3 class="skill-title">Database</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">MySQL</span>
+                        <span class="skill-tag">Query Opt.</span>
+                        <span class="skill-tag">Indexing</span>
+                        <span class="skill-tag">Schema Design</span>
+                    </div>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-icon"><i class="fas fa-code"></i></div>
+                    <h3 class="skill-title">Languages</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">C++</span>
+                        <span class="skill-tag">JavaScript</span>
+                        <span class="skill-tag">TypeScript</span>
+                        <span class="skill-tag">C</span>
+                    </div>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-icon"><i class="fas fa-tachometer-alt"></i></div>
+                    <h3 class="skill-title">Performance</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Caching</span>
+                        <span class="skill-tag">Load Balancing</span>
+                        <span class="skill-tag">Async Prog.</span>
+                        <span class="skill-tag">Optimization</span>
+                    </div>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-icon"><i class="fas fa-laptop-code"></i></div>
+                    <h3 class="skill-title">Frontend</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">React.js</span>
+                        <span class="skill-tag">Next.js</span>
+                        <span class="skill-tag">Tailwind</span>
+                        <span class="skill-tag">Vite</span>
+                    </div>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-icon"><i class="fas fa-tools"></i></div>
+                    <h3 class="skill-title">DevTools</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Git</span>
+                        <span class="skill-tag">Github</span>
+                        <span class="skill-tag">CI/CD</span>
+                        <span class="skill-tag">Postman</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="projects">
+        <div class="projects-container">
+            <h2 class="section-title">FEATURED PROJECTS</h2>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <div class="project-image">
+                        <i class="fas fa-video project-icon"></i>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">VIDEOGRAM</h3>
+                        <p class="project-description">Scalable video streaming platform with intelligent categorization serving 5000+ videos with 40% latency reduction</p>
+                        <div class="project-tech">
+                            <span class="tech-badge">Node.js</span>
+                            <span class="tech-badge">Supabase</span>
+                            <span class="tech-badge">YouTube API</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://videogram-tau.vercel.app/" class="project-link">
+                                <i class="fas fa-external-link-alt"></i> Live Demo
+                            </a>
+                            <a href="https://github.com/YashBhardwaj123/videogram" class="project-link">
+                                <i class="fab fa-github"></i> Code
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-image" style="background: var(--gradient-3);">
+                        <i class="fas fa-list project-icon"></i>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">PLAYLIST WATCHER</h3>
+                        <p class="project-description">RESTful backend for playlist management with optimized caching achieving 30% faster response times</p>
+                        <div class="project-tech">
+                            <span class="tech-badge">Express.js</span>
+                            <span class="tech-badge">MySQL</span>
+                            <span class="tech-badge">REST API</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://project-playlist-watcher.onrender.com/" class="project-link">
+                                <i class="fas fa-external-link-alt"></i> Live Demo
+                            </a>
+                            <a href="https://github.com/YashBhardwaj123/youtube-watcher" class="project-link">
+                                <i class="fab fa-github"></i> Code
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-image" style="background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);">
+                        <i class="fas fa-sort project-icon"></i>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">SORTIFY</h3>
+                        <p class="project-description">Algorithm visualization platform with real-time processing at 60 FPS, reducing learning time by 30%</p>
+                        <div class="project-tech">
+                            <span class="tech-badge">Next.js</span>
+                            <span class="tech-badge">TypeScript</span>
+                            <span class="tech-badge">Algorithms</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://sortify-eta.vercel.app/" class="project-link">
+                                <i class="fas fa-external-link-alt"></i> Live Demo
+                            </a>
+                            <a href="https://github.com/YashBhardwaj123/Sortify" class="project-link">
+                                <i class="fab fa-github"></i> Code
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact">
+        <div class="contact-container">
+            <h2 class="section-title">CONNECT</h2>
+            <div class="contact-grid">
+                <div class="contact-item">
+                    <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+                    <div class="contact-label">Email</div>
+                    <div class="contact-value">yashbhxrdwaj@gmail.com</div>
+                </div>
+                <div class="contact-item">
+                    <div class="contact-icon"><i class="fas fa-phone"></i></div>
+                    <div class="contact-label">Phone</div>
+                    <div class="contact-value">+91 8000411571</div>
+                </div>
+                <div class="contact-item">
+                    <div class="contact-icon"><i class="fas fa-map-marker-alt"></i></div>
+                    <div class="contact-label">Location</div>
+                    <div class="contact-value">Bhopal, India</div>
+                </div>
+            </div>
+            <div class="social-links">
+                <a href="https://linkedin.com" class="social-link">
+                    <i class="fab fa-linkedin"></i>
+                </a>
+                <a href="https://github.com" class="social-link">
+                    <i class="fab fa-github"></i>
+                </a>
+                <a href="https://codechef.com" class="social-link">
+                    <i class="fas fa-code"></i>
+                </a>
+                <a href="https://leetcode.com" class="social-link">
+                    <i class="fas fa-laptop-code"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 YASH BHARDWAJ | CRAFTED WITH <span style="color: var(--primary);">❤</span> AND CODE</p>
+    </footer>
+
+    <script src="script.js" defer></script>
+</body>
+</html>
